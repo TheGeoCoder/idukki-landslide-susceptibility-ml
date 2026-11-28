@@ -1,0 +1,23 @@
+﻿# Virtual environment & Python cache
+.venv/
+__pycache__/
+*.py[cod]
+
+# Heavy geospatial rasters, raw data & trained model binaries
+data/raw/
+data/processed/
+*.tif
+*.tiff
+*.parquet
+*.joblib
+
+# Keep lightweight vector boundaries & final summary figures/metrics
+!data/raw/study_area_wgs84.geojson
+!outputs/figures/*.png
+!outputs/models/preprocess_params.json
+!outputs/research_summary.md
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+.vscode/

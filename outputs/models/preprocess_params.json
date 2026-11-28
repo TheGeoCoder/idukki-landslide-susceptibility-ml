@@ -1,0 +1,156 @@
+{
+  "plan_curv_clip_min": -0.051603276282548904,
+  "plan_curv_clip_max": 0.04412971809506416,
+  "kept_features_after_vif": [
+    "bdod",
+    "clay",
+    "dem_filled",
+    "dist_roads",
+    "flow_acc",
+    "imd_rain",
+    "ndvi",
+    "plan_curv",
+    "sand",
+    "slope",
+    "twi",
+    "aspect_north",
+    "aspect_east"
+  ],
+  "vif_table": [
+    {
+      "feature": "bdod",
+      "VIF": 7.895683160227779
+    },
+    {
+      "feature": "clay",
+      "VIF": 3.5830559903741275
+    },
+    {
+      "feature": "dem_filled",
+      "VIF": 2.806889106938816
+    },
+    {
+      "feature": "dist_roads",
+      "VIF": 1.49135746381391
+    },
+    {
+      "feature": "flow_acc",
+      "VIF": 5.920132763398554
+    },
+    {
+      "feature": "imd_rain",
+      "VIF": 1.8164691359006826
+    },
+    {
+      "feature": "ndvi",
+      "VIF": 1.1188175459428715
+    },
+    {
+      "feature": "plan_curv",
+      "VIF": 1.3952493072102305
+    },
+    {
+      "feature": "sand",
+      "VIF": 3.936900101437582
+    },
+    {
+      "feature": "slope",
+      "VIF": 1.8695127423608635
+    },
+    {
+      "feature": "twi",
+      "VIF": 7.027428149163738
+    },
+    {
+      "feature": "aspect_north",
+      "VIF": 1.0586768722184379
+    },
+    {
+      "feature": "aspect_east",
+      "VIF": 1.0395657815676846
+    }
+  ],
+  "best_model": "RandomForest",
+  "cv_benchmark": {
+    "RandomForest_spatial": {
+      "roc_auc_mean": 0.8944762273398389,
+      "roc_auc_std": 0.019552637043409635,
+      "pr_auc_mean": 0.8935017640163458,
+      "pr_auc_std": 0.02535533738695497,
+      "f1_mean": 0.7996582436344163,
+      "f1_std": 0.025839493166981715,
+      "kappa_mean": 0.6100258271898726,
+      "kappa_std": 0.04294607922153153
+    },
+    "RandomForest_naive": {
+      "roc_auc_mean": 0.9071383374867066,
+      "roc_auc_std": 0.0051882289659702435,
+      "pr_auc_mean": 0.9049369346836096,
+      "pr_auc_std": 0.006653984534030498,
+      "f1_mean": 0.8104173575953414,
+      "f1_std": 0.006063588468300503,
+      "kappa_mean": 0.6249038373061083,
+      "kappa_std": 0.011507376775527855
+    },
+    "XGBoost_spatial": {
+      "roc_auc_mean": 0.8882043138380237,
+      "roc_auc_std": 0.02000754462599192,
+      "pr_auc_mean": 0.8804592098877846,
+      "pr_auc_std": 0.025544465078406443,
+      "f1_mean": 0.7925867821199248,
+      "f1_std": 0.029657071117729153,
+      "kappa_mean": 0.5945177371957865,
+      "kappa_std": 0.057531119925232
+    },
+    "XGBoost_naive": {
+      "roc_auc_mean": 0.9061687211314107,
+      "roc_auc_std": 0.00508063368646802,
+      "pr_auc_mean": 0.8982417844620997,
+      "pr_auc_std": 0.0066052329081171144,
+      "f1_mean": 0.813883814509255,
+      "f1_std": 0.005355553995496065,
+      "kappa_mean": 0.6265169752235371,
+      "kappa_std": 0.005831229513314058
+    },
+    "LightGBM_spatial": {
+      "roc_auc_mean": 0.8864352778113236,
+      "roc_auc_std": 0.019103803113351248,
+      "pr_auc_mean": 0.8766001737565272,
+      "pr_auc_std": 0.029285927281550456,
+      "f1_mean": 0.7999532416169388,
+      "f1_std": 0.029297265997263636,
+      "kappa_mean": 0.6036667117255741,
+      "kappa_std": 0.05294926178969387
+    },
+    "LightGBM_naive": {
+      "roc_auc_mean": 0.9047962413295029,
+      "roc_auc_std": 0.00569800120823378,
+      "pr_auc_mean": 0.8989586564185366,
+      "pr_auc_std": 0.008038100147815173,
+      "f1_mean": 0.8184557473012161,
+      "f1_std": 0.005164328876349517,
+      "kappa_mean": 0.6296945090374921,
+      "kappa_std": 0.010448511614132135
+    }
+  },
+  "shap_top3_features": [
+    "dist_roads",
+    "slope",
+    "imd_rain"
+  ],
+  "shap_mean_abs": {
+    "bdod": 0.01076675576613539,
+    "clay": 0.02067330007942943,
+    "dem_filled": 0.05085247928892487,
+    "dist_roads": 0.16675145875907518,
+    "flow_acc": 0.008617312688388792,
+    "imd_rain": 0.052450886906663,
+    "ndvi": 0.022216050230030725,
+    "plan_curv": 0.011161034953080717,
+    "sand": 0.012694055937303586,
+    "slope": 0.06854384304040459,
+    "twi": 0.0055110155360101835,
+    "aspect_north": 0.005432362586338126,
+    "aspect_east": 0.005470111285904919
+  }
+}
